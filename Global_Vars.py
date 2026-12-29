@@ -1,0 +1,15 @@
+class Global_vars:
+    model = []
+    UNET_PATH = []
+    Images = []
+    Data = []
+    Feat = []
+    Target = []
+    learnperc = None
+    Train_Data = []
+    Train_Target = []
+    Test_Data = []
+    Test_Target = []
+    Image = []
+    Feat2 = []
+    Feat1 = []
